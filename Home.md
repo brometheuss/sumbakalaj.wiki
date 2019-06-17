@@ -1,0 +1,5 @@
+Ova aplikacija je zamisljena kao realizacija sajta polovniautomobili.com, tj demonstracija nekog osnovno skupa funkcionalnosti koje bi jedna ovakva aplikacija trebalo da ima. Omoguceno je administriranje entiteta preko apija, dok su u okviru MVC-a obuhvacena 2 bitna entita ove aplikacije. Validacija je uradjena na MVC delu, pomocu izuzetaka, takodje postoji i serverska validacija. Omoguceno je i automatsko slanje mejla prilikom kreiranja novog korisnika, realizovano je takodje preko interfejsa, koji sadrzi potpis metode, i same implementacije tog metoda u okviru biznis logike, sto nam omogucava nezavisnost, u slucaju da ta funkcionalnost mora da se izmeni, odnosno nadogradi. Korisnik moze dodavati oglas, a trenutno je omogucena pretraga samo na osnovu Proizvodjaca, modela i vrste goriva vozila.
+
+Dijagram baze podataka:
+ 
+(https://imgur.com/a/kZutfcP)
